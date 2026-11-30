@@ -1,0 +1,523 @@
+{
+  "schema": "FootZone-Site-Telemetry",
+  "exportedAt": "2026-11-30T19:54:52.045Z",
+  "seoMeta": {
+    "title": "FootZone | Camisas, chuteiras e artigos de futebol",
+    "description": "Na FootZone você encontra camisas de times, chuteiras, bolas e acessórios para viver sua paixão pelo futebol. Conheça nossos produtos e novidades.",
+    "language": "pt-BR",
+    "h1Count": 1,
+    "h2Count": 6,
+    "h3Count": 9,
+    "imageCount": 0,
+    "imagesWithoutAlt": 0,
+    "hasSchema": true,
+    "wordCount": 386
+  },
+  "eventos": [
+    {
+      "session": "sess_mx3oiuwg",
+      "type": "page_view",
+      "timestamp": "2026-11-30T19:46:56.368Z",
+      "url": "https://paizao776.github.io/web_004/",
+      "viewport": {
+        "width": 1366,
+        "height": 599
+      },
+      "scrollY": 0,
+      "data": {
+        "title": "FootZone | Camisas, chuteiras e artigos de futebol"
+      }
+    },
+    {
+      "session": "sess_mx3oiuwg",
+      "type": "section_view",
+      "timestamp": "2026-11-30T19:46:56.499Z",
+      "url": "https://paizao776.github.io/web_004/",
+      "viewport": {
+        "width": 1366,
+        "height": 599
+      },
+      "scrollY": 0,
+      "data": {
+        "section": "sobre"
+      }
+    },
+    {
+      "session": "sess_mx3oiuwg",
+      "type": "section_view",
+      "timestamp": "2026-11-30T19:46:56.499Z",
+      "url": "https://paizao776.github.io/web_004/",
+      "viewport": {
+        "width": 1366,
+        "height": 599
+      },
+      "scrollY": 0,
+      "data": {
+        "section": "hero"
+      }
+    },
+    {
+      "session": "sess_mx3onueb",
+      "type": "page_view",
+      "timestamp": "2026-11-30T19:50:48.995Z",
+      "url": "https://paizao776.github.io/web_004/",
+      "viewport": {
+        "width": 1366,
+        "height": 599
+      },
+      "scrollY": 0,
+      "data": {
+        "title": "FootZone | Camisas, chuteiras e artigos de futebol"
+      }
+    },
+    {
+      "session": "sess_mx3onueb",
+      "type": "section_view",
+      "timestamp": "2026-11-30T19:50:49.126Z",
+      "url": "https://paizao776.github.io/web_004/",
+      "viewport": {
+        "width": 1366,
+        "height": 599
+      },
+      "scrollY": 0,
+      "data": {
+        "section": "sobre"
+      }
+    },
+    {
+      "session": "sess_mx3onueb",
+      "type": "section_view",
+      "timestamp": "2026-11-30T19:50:49.127Z",
+      "url": "https://paizao776.github.io/web_004/",
+      "viewport": {
+        "width": 1366,
+        "height": 599
+      },
+      "scrollY": 0,
+      "data": {
+        "section": "hero"
+      }
+    },
+    {
+      "session": "sess_mx3onueb",
+      "type": "section_view",
+      "timestamp": "2026-11-30T19:50:52.171Z",
+      "url": "https://paizao776.github.io/web_004/",
+      "viewport": {
+        "width": 1366,
+        "height": 599
+      },
+      "scrollY": 251,
+      "data": {
+        "section": "produtos"
+      }
+    },
+    {
+      "session": "sess_mx3onueb",
+      "type": "section_view",
+      "timestamp": "2026-11-30T19:50:52.211Z",
+      "url": "https://paizao776.github.io/web_004/",
+      "viewport": {
+        "width": 1366,
+        "height": 599
+      },
+      "scrollY": 817,
+      "data": {
+        "section": "conteudo"
+      }
+    },
+    {
+      "session": "sess_mx3onueb",
+      "type": "section_view",
+      "timestamp": "2026-11-30T19:50:52.247Z",
+      "url": "https://paizao776.github.io/web_004/",
+      "viewport": {
+        "width": 1366,
+        "height": 599
+      },
+      "scrollY": 1324,
+      "data": {
+        "section": "jornada"
+      }
+    },
+    {
+      "session": "sess_mx3onueb",
+      "type": "cta_click",
+      "timestamp": "2026-11-30T19:51:30.541Z",
+      "url": "https://paizao776.github.io/web_004/",
+      "viewport": {
+        "width": 1366,
+        "height": 599
+      },
+      "scrollY": 3033,
+      "data": {
+        "text": "Enviar interesse →"
+      }
+    },
+    {
+      "session": "sess_mx3onueb",
+      "type": "click",
+      "timestamp": "2026-11-30T19:51:30.541Z",
+      "url": "https://paizao776.github.io/web_004/",
+      "viewport": {
+        "width": 1366,
+        "height": 599
+      },
+      "scrollY": 3033,
+      "data": {
+        "text": "Enviar interesse →",
+        "target": ""
+      }
+    },
+    {
+      "session": "sess_mx3onueb",
+      "type": "form_submit",
+      "timestamp": "2026-11-30T19:51:30.543Z",
+      "url": "https://paizao776.github.io/web_004/",
+      "viewport": {
+        "width": 1366,
+        "height": 599
+      },
+      "scrollY": 3033,
+      "data": {
+        "nome_mascarado": "Kauã ***",
+        "email_mascarado": "lu***@gmail.com",
+        "assunto": "Camisas de times",
+        "perfil": "Torcedor",
+        "tem_mensagem": true
+      }
+    },
+    {
+      "session": "sess_mx3oqfcc",
+      "type": "page_view",
+      "timestamp": "2026-11-30T19:52:49.452Z",
+      "url": "https://paizao776.github.io/web_004/",
+      "viewport": {
+        "width": 1366,
+        "height": 599
+      },
+      "scrollY": 0,
+      "data": {
+        "title": "FootZone | Camisas, chuteiras e artigos de futebol"
+      }
+    },
+    {
+      "session": "sess_mx3oqfcc",
+      "type": "section_view",
+      "timestamp": "2026-11-30T19:52:49.571Z",
+      "url": "https://paizao776.github.io/web_004/",
+      "viewport": {
+        "width": 1366,
+        "height": 599
+      },
+      "scrollY": 0,
+      "data": {
+        "section": "hero"
+      }
+    },
+    {
+      "session": "sess_mx3oqfcc",
+      "type": "section_view",
+      "timestamp": "2026-11-30T19:52:49.572Z",
+      "url": "https://paizao776.github.io/web_004/",
+      "viewport": {
+        "width": 1366,
+        "height": 599
+      },
+      "scrollY": 0,
+      "data": {
+        "section": "sobre"
+      }
+    },
+    {
+      "session": "sess_mx3oqfcc",
+      "type": "section_view",
+      "timestamp": "2026-11-30T19:52:50.545Z",
+      "url": "https://paizao776.github.io/web_004/",
+      "viewport": {
+        "width": 1366,
+        "height": 599
+      },
+      "scrollY": 237,
+      "data": {
+        "section": "produtos"
+      }
+    },
+    {
+      "session": "sess_mx3oqfcc",
+      "type": "section_view",
+      "timestamp": "2026-11-30T19:52:50.821Z",
+      "url": "https://paizao776.github.io/web_004/",
+      "viewport": {
+        "width": 1366,
+        "height": 599
+      },
+      "scrollY": 727,
+      "data": {
+        "section": "conteudo"
+      }
+    },
+    {
+      "session": "sess_mx3oqfcc",
+      "type": "section_view",
+      "timestamp": "2026-11-30T19:52:50.895Z",
+      "url": "https://paizao776.github.io/web_004/",
+      "viewport": {
+        "width": 1366,
+        "height": 599
+      },
+      "scrollY": 1388,
+      "data": {
+        "section": "jornada"
+      }
+    },
+    {
+      "session": "sess_mx3oqfcc",
+      "type": "scroll",
+      "timestamp": "2026-11-30T19:52:50.910Z",
+      "url": "https://paizao776.github.io/web_004/",
+      "viewport": {
+        "width": 1366,
+        "height": 599
+      },
+      "scrollY": 1549,
+      "data": {
+        "depth": 50
+      }
+    },
+    {
+      "session": "sess_mx3oqfcc",
+      "type": "scroll",
+      "timestamp": "2026-11-30T19:53:13.172Z",
+      "url": "https://paizao776.github.io/web_004/",
+      "viewport": {
+        "width": 1366,
+        "height": 599
+      },
+      "scrollY": 3084,
+      "data": {
+        "depth": 100
+      }
+    },
+    {
+      "session": "sess_mx3oqfcc",
+      "type": "cta_click",
+      "timestamp": "2026-11-30T19:53:25.077Z",
+      "url": "https://paizao776.github.io/web_004/",
+      "viewport": {
+        "width": 1366,
+        "height": 599
+      },
+      "scrollY": 3093,
+      "data": {
+        "text": "Enviar interesse →"
+      }
+    },
+    {
+      "session": "sess_mx3oqfcc",
+      "type": "click",
+      "timestamp": "2026-11-30T19:53:25.078Z",
+      "url": "https://paizao776.github.io/web_004/",
+      "viewport": {
+        "width": 1366,
+        "height": 599
+      },
+      "scrollY": 3093,
+      "data": {
+        "text": "Enviar interesse →",
+        "target": ""
+      }
+    },
+    {
+      "session": "sess_mx3oqfcc",
+      "type": "form_submit",
+      "timestamp": "2026-11-30T19:53:25.079Z",
+      "url": "https://paizao776.github.io/web_004/",
+      "viewport": {
+        "width": 1366,
+        "height": 599
+      },
+      "scrollY": 3093,
+      "data": {
+        "nome_mascarado": "natan ***",
+        "email_mascarado": "na***@gmail.com",
+        "assunto": "Chuteiras",
+        "perfil": "Jogador",
+        "tem_mensagem": true
+      }
+    },
+    {
+      "session": "sess_mx3orznw",
+      "type": "page_view",
+      "timestamp": "2026-11-30T19:54:02.444Z",
+      "url": "https://paizao776.github.io/web_004/",
+      "viewport": {
+        "width": 1366,
+        "height": 599
+      },
+      "scrollY": 0,
+      "data": {
+        "title": "FootZone | Camisas, chuteiras e artigos de futebol"
+      }
+    },
+    {
+      "session": "sess_mx3orznw",
+      "type": "section_view",
+      "timestamp": "2026-11-30T19:54:02.569Z",
+      "url": "https://paizao776.github.io/web_004/",
+      "viewport": {
+        "width": 1366,
+        "height": 599
+      },
+      "scrollY": 0,
+      "data": {
+        "section": "hero"
+      }
+    },
+    {
+      "session": "sess_mx3orznw",
+      "type": "section_view",
+      "timestamp": "2026-11-30T19:54:02.570Z",
+      "url": "https://paizao776.github.io/web_004/",
+      "viewport": {
+        "width": 1366,
+        "height": 599
+      },
+      "scrollY": 0,
+      "data": {
+        "section": "sobre"
+      }
+    },
+    {
+      "session": "sess_mx3orznw",
+      "type": "section_view",
+      "timestamp": "2026-11-30T19:54:03.351Z",
+      "url": "https://paizao776.github.io/web_004/",
+      "viewport": {
+        "width": 1366,
+        "height": 599
+      },
+      "scrollY": 263,
+      "data": {
+        "section": "produtos"
+      }
+    },
+    {
+      "session": "sess_mx3orznw",
+      "type": "scroll",
+      "timestamp": "2026-11-30T19:54:03.389Z",
+      "url": "https://paizao776.github.io/web_004/",
+      "viewport": {
+        "width": 1366,
+        "height": 599
+      },
+      "scrollY": 784,
+      "data": {
+        "depth": 25
+      }
+    },
+    {
+      "session": "sess_mx3orznw",
+      "type": "section_view",
+      "timestamp": "2026-11-30T19:54:03.390Z",
+      "url": "https://paizao776.github.io/web_004/",
+      "viewport": {
+        "width": 1366,
+        "height": 599
+      },
+      "scrollY": 784,
+      "data": {
+        "section": "conteudo"
+      }
+    },
+    {
+      "session": "sess_mx3orznw",
+      "type": "section_view",
+      "timestamp": "2026-11-30T19:54:03.425Z",
+      "url": "https://paizao776.github.io/web_004/",
+      "viewport": {
+        "width": 1366,
+        "height": 599
+      },
+      "scrollY": 1292,
+      "data": {
+        "section": "jornada"
+      }
+    },
+    {
+      "session": "sess_mx3orznw",
+      "type": "scroll",
+      "timestamp": "2026-11-30T19:54:03.657Z",
+      "url": "https://paizao776.github.io/web_004/",
+      "viewport": {
+        "width": 1366,
+        "height": 599
+      },
+      "scrollY": 3093,
+      "data": {
+        "depth": 100
+      }
+    },
+    {
+      "session": "sess_mx3orznw",
+      "type": "section_view",
+      "timestamp": "2026-11-30T19:54:04.206Z",
+      "url": "https://paizao776.github.io/web_004/",
+      "viewport": {
+        "width": 1366,
+        "height": 599
+      },
+      "scrollY": 1783,
+      "data": {
+        "section": "jornada"
+      }
+    },
+    {
+      "session": "sess_mx3orznw",
+      "type": "cta_click",
+      "timestamp": "2026-11-30T19:54:49.269Z",
+      "url": "https://paizao776.github.io/web_004/",
+      "viewport": {
+        "width": 1366,
+        "height": 599
+      },
+      "scrollY": 3093,
+      "data": {
+        "text": "Enviar interesse →"
+      }
+    },
+    {
+      "session": "sess_mx3orznw",
+      "type": "click",
+      "timestamp": "2026-11-30T19:54:49.270Z",
+      "url": "https://paizao776.github.io/web_004/",
+      "viewport": {
+        "width": 1366,
+        "height": 599
+      },
+      "scrollY": 3093,
+      "data": {
+        "text": "Enviar interesse →",
+        "target": ""
+      }
+    },
+    {
+      "session": "sess_mx3orznw",
+      "type": "form_submit",
+      "timestamp": "2026-11-30T19:54:49.271Z",
+      "url": "https://paizao776.github.io/web_004/",
+      "viewport": {
+        "width": 1366,
+        "height": 599
+      },
+      "scrollY": 3093,
+      "data": {
+        "nome_mascarado": "luva ***",
+        "email_mascarado": "sa***@gmail.com",
+        "assunto": "Chuteiras",
+        "perfil": "Jogador",
+        "tem_mensagem": true
+      }
+    }
+  ]
+}
